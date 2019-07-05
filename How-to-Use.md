@@ -7,7 +7,11 @@
 * Cyan - This will take you to the Block printing GUI.
 ![](https://i.ibb.co/zVSJVN5/print.png)
 
+
 The block printing GUI is the same as the photo printing GUI except for:
 * Red - This is which face of the block to print from. In some cases, there are several blocks that have more than one face such as grass, logs, furnace. 
 * Blue - This is where you choose the block to print from. 
 ![](https://i.ibb.co/ZX3MZXb/page-2.png)
+
+* Crafting Recipe:
+![](https://i.ibb.co/2vVwqTJ/craft.png)
