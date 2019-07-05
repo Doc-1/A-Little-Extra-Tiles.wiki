@@ -4,5 +4,6 @@ This mod requires both Little Tiles and CreativeCore made by CreativeMD. If you 
 On to what this mod-addon does. You can upload any image as long as it is smaller than 128 by 128 pixels by default from either your desktop or a URL link into Minecraft as a Little Tile Structure. You can also print out any block as a static texture, meaning that no matter where you place it the texture will not move as it does normally in Little Tiles. You can easily upload a painting or a looping texture to create wallpaper, flooring/ceiling, or get a texture for building miscellaneous structures.
 
 
-Here is an example of what you can make using images I found on Google. I do not own any of the textures or paintings.
-![](https://i.ibb.co/d5KyQX8/2019-07-03-11-08-16.png)
+Here are examples of what you can make using images I found on Google. I do not own any of the textures or paintings.
+![](https://i.ibb.co/89Zcxsn/2019-07-03-15-09-33.png)
+![](https://i.ibb.co/QF0g8dB/2019-07-01-21-30-54.png)
